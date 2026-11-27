@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ASTRA.App/ASTRA.App.csproj" />
+  </Folder>
+</Solution>
